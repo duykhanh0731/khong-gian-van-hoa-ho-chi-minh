@@ -33,9 +33,44 @@
 .footer{background:#351014;color:#e9ddce;padding:52px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:35px}.footer h3{font:700 1.2rem var(--serif);color:#e4c989;margin-bottom:13px}.footer p,.footer a{font-size:.78rem;color:#d5c5b5}.footer a{display:block;margin:6px 0}.footer-bottom{border-top:1px solid #ffffff24;margin-top:35px;padding-top:18px;text-align:center;font-size:.68rem;color:#bba99a}
 .backtop{position:fixed;right:20px;bottom:20px;width:42px;height:42px;background:var(--gold);color:var(--wine2);border:0;border-radius:50%;font-size:1.2rem;box-shadow:var(--shadow);display:none;z-index:20}.backtop.show{display:block}.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s,transform .65s}.reveal.visible{opacity:1;transform:none}
 @media(max-width:900px){.navlinks{gap:12px}.navlinks a{font-size:.68rem}.brand{min-width:190px}.intro-grid{gap:35px}.gallery-grid{grid-template-rows:160px 160px}}
-@media(max-width:720px){.topline .wrap{justify-content:center;text-align:center}.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:18px 22px 22px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{font-size:.8rem;padding:7px}.nav-cta{text-align:center}.hero{min-height:590px}.hero-content{padding:75px 0}.section{padding:65px 0}.intro-grid{grid-template-columns:1fr}.portrait-frame{max-width:500px;width:calc(100% - 15px);margin:auto}.pillar-grid{grid-template-columns:1fr 1fr}.youth-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.gallery-item:first-child{grid-row:span 2}.source-list{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:span 2}}
-@media(max-width:480px){.wrap{width:min(100% - 30px,1160px)}.brand strong{font-size:.72rem}.brand small{font-size:.55rem}.brand-mark{width:38px;height:38px}.hero h1{font-size:2.65rem}.hero-lead{font-size:.9rem}.fact-row{gap:6px}.fact strong{font-size:1.15rem}.fact small{font-size:.6rem}.pillar-grid{grid-template-columns:1fr}.time-item{grid-template-columns:72px 1fr;gap:28px}.timeline:before{left:91px}.time-item:before{left:85px}.time-year{font-size:.95rem}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:150px 130px 130px}.gallery-item{padding:12px}.gallery-item span{font-size:.72rem}.quiz-box{padding:20px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
+@media(max-width:720px){.topline .wrap{justify-content:center;text-align:center}.nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:18px 22px 22px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.navlinks.open{display:flex}.navlinks a{font-size:.8rem;padding:7px}.nav-cta{text-align:center}.hero{min-height:590px}.hero-content{padding:75px 0}.section{padding:65px 0}.intro-grid{grid-template-columns:1fr}.portrait-frame{max-width:500px;width:calc(100% - 15px);margin:auto}.pillar-grid{grid-template-columns:1fr 1fr}.youth-grid{grid-template-columns:1fr}.bch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.bch-card,.bch-card:nth-child(4),.bch-card:nth-child(5){grid-column:auto}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.gallery-item:first-child{grid-row:span 2}.source-list{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:span 2}}
+@media(max-width:480px){.wrap{width:min(100% - 30px,1160px)}.brand strong{font-size:.72rem}.brand small{font-size:.55rem}.brand-mark{width:38px;height:38px}.hero h1{font-size:2.65rem}.hero-lead{font-size:.9rem}.fact-row{gap:6px}.fact strong{font-size:1.15rem}.fact small{font-size:.6rem}.pillar-grid{grid-template-columns:1fr}.bch-grid{grid-template-columns:1fr}.time-item{grid-template-columns:72px 1fr;gap:28px}.timeline:before{left:91px}.time-item:before{left:85px}.time-year{font-size:.95rem}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:150px 130px 130px}.gallery-item{padding:12px}.gallery-item span{font-size:.72rem}.quiz-box{padding:20px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Khu pho 25 and youth union */
+.community-section{background:#fffdf8}
+.community-intro{max-width:760px;margin:-18px auto 34px;text-align:center;color:var(--muted);font-size:.9rem}
+.people-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:850px;margin:0 auto 38px}
+.person-card{display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);padding:17px;box-shadow:0 8px 24px rgba(54,32,20,.045)}
+.person-photo{height:150px;background:linear-gradient(145deg,#eadfc9,#c9a45c);display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#674b2a;font-size:.7rem;font-weight:700;letter-spacing:.06em;border:5px solid #f5eddd}
+.person-card h3{font:700 1.15rem var(--serif);color:var(--wine);margin:5px 0}
+.person-card p{font-size:.8rem;color:var(--muted);margin:3px 0}
+.person-role{display:inline-block;color:#98713a;font-size:.68rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.info-panels{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.info-panel{padding:24px;background:var(--cream);border-top:3px solid var(--gold)}
+.info-panel .panel-no{font:700 1.7rem var(--serif);color:#c2a269}
+.info-panel h3{font:700 1.08rem var(--serif);color:var(--wine);margin:7px 0}
+.info-panel p{font-size:.82rem;color:var(--muted)}
+.community-note{max-width:900px;margin:30px auto 0;padding:20px 24px;border:1px solid #e4d4b4;background:#fbf6eb;text-align:center;color:#665647;font:italic 1rem/1.7 var(--serif)}
+.youth-unit{background:var(--cream)}
+.bch-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-bottom:34px}.bch-card{grid-column:span 2}.bch-card:nth-child(4),.bch-card:nth-child(5){grid-column:span 3}
+.bch-card{background:#fff;border:1px solid var(--line);padding:15px;text-align:center}
+.bch-photo{height:175px;background:linear-gradient(145deg,#eadfc9,#c9a45c);display:grid;place-items:center;color:#674b2a;font-size:.7rem;font-weight:700;letter-spacing:.06em;border:5px solid #f5eddd;margin-bottom:13px}
+.bch-card h3{font:700 1.05rem var(--serif);color:var(--wine);margin:4px 0}
+.bch-card p{font-size:.77rem;color:var(--muted)}
+.activity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.activity-card{background:#fff;padding:22px;border-left:3px solid var(--gold);box-shadow:0 8px 25px rgba(54,32,20,.04)}
+.activity-card .activity-no{font:700 1.45rem var(--serif);color:#b18b4b}
+.activity-card h3{font:700 1.08rem var(--serif);color:var(--wine);margin:5px 0}
+.activity-card p{font-size:.82rem;color:var(--muted)}
+.activity-photo{height:150px;margin-top:14px;background:linear-gradient(135deg,#8b3430,#d4b579);display:grid;place-items:center;color:white;font-size:.72rem;font-weight:700;letter-spacing:.07em;text-align:center;padding:12px}
+.highlight-strip{margin-top:28px;background:var(--wine);color:#fff4df;padding:25px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.highlight-strip strong{font:700 1.3rem var(--serif);color:#f0d9a8;display:block}
+.highlight-strip p{font-size:.82rem;color:#e6d8c9;margin-top:5px}
+.highlight-strip span{font:700 2rem var(--serif);color:var(--gold)}
+@media(max-width:720px){.people-grid{grid-template-columns:1fr}.info-panels{grid-template-columns:1fr}.bch-grid{grid-template-columns:repeat(2,1fr)}.activity-grid{grid-template-columns:1fr}.person-card{grid-template-columns:112px 1fr}.person-photo{height:135px}.bch-photo{height:145px}.highlight-strip{align-items:flex-start}.highlight-strip span{font-size:1.5rem}}
+@media(max-width:480px){.bch-grid{grid-template-columns:1fr 1fr}.bch-card{padding:10px}.bch-photo{height:125px}.person-card{grid-template-columns:96px 1fr;gap:12px;padding:12px}.person-photo{height:120px;font-size:.6rem}.highlight-strip{padding:20px;}}
+
 </style>
 </head>
 <body>
@@ -44,7 +79,7 @@
 <a class="brand" href="#trang-chu"><span class="brand-mark">H</span><span><strong>KHÔNG GIAN VĂN HÓA<br>HỒ CHÍ MINH</strong><small>DẤU ẤN TUỔI TRẺ</small></span></a>
 <button class="menu-btn" id="menuBtn" aria-label="Mở menu">☰</button>
 <nav class="navlinks" id="navLinks">
-<a href="#gioi-thieu">GIỚI THIỆU</a><a href="#tu-tuong">GIÁ TRỊ CỐT LÕI</a><a href="#hanh-trinh">DÒNG THỜI GIAN</a><a href="#tuoi-tre">TUỔI TRẺ</a><a href="#tu-lieu">TƯ LIỆU</a><a class="nav-cta" href="#tuong-tac">TÌM HIỂU NGAY</a>
+<a href="#gioi-thieu">GIỚI THIỆU</a><a href="#tu-tuong">GIÁ TRỊ CỐT LÕI</a><a href="#hanh-trinh">DÒNG THỜI GIAN</a><a href="#tuoi-tre">TUỔI TRẺ</a><a href="#ban-dieu-hanh">BAN ĐIỀU HÀNH</a><a href="#chi-doan">CHI ĐOÀN</a><a href="#tu-lieu">TƯ LIỆU</a><a class="nav-cta" href="#tuong-tac">TÌM HIỂU NGAY</a>
 </nav></div></header>
 
 <main>
@@ -98,6 +133,49 @@
 <article class="youth-card reveal"><div class="num">06 / NÊU GƯƠNG</div><h3>Mỗi đoàn viên một việc làm tốt</h3><p>Đăng ký việc làm cụ thể, duy trì thường xuyên, đánh giá kết quả và lan tỏa những tấm gương người tốt, việc tốt.</p></article>
 </div></div></section>
 
+
+<!-- Ban dieu hanh Khu pho 25 -->
+<section class="section community-section" id="ban-dieu-hanh">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">ĐỒNG HÀNH CÙNG CỘNG ĐỒNG</div><h2>Ban điều hành Khu phố 25</h2><div class="ornament"><span></span></div><p>Kết nối người dân, phối hợp triển khai các hoạt động tại địa bàn và góp phần xây dựng khu dân cư đoàn kết, nghĩa tình, văn minh.</p></div>
+  <p class="community-intro">Giới thiệu cấp ủy và các nhân sự nòng cốt phối hợp công tác tại Khu phố 25. Họ tên, hình ảnh và thông tin cụ thể sẽ được cập nhật theo danh sách chính thức của địa phương.</p>
+  <h3 style="font:700 1.35rem var(--serif);color:var(--wine);text-align:center;margin:0 0 20px">Cấp ủy và các nhân sự phụ trách</h3>
+  <div class="people-grid">
+   <article class="person-card reveal"><div class="person-photo">BỔ SUNG<br>ẢNH CHÂN DUNG</div><div><span class="person-role">CẤP ỦY CHI BỘ</span><h3>Bí thư Chi bộ</h3><p><strong>Họ và tên:</strong> [Cập nhật sau]</p><p><strong>Vai trò:</strong> Phụ trách công tác lãnh đạo của Chi bộ tại khu phố.</p></div></article>
+   <article class="person-card reveal"><div class="person-photo">BỔ SUNG<br>ẢNH CHÂN DUNG</div><div><span class="person-role">CẤP ỦY CHI BỘ</span><h3>Phó Bí thư Chi bộ – Trưởng Văn phòng Khu phố</h3><p><strong>Họ và tên:</strong> [Cập nhật sau]</p><p><strong>Vai trò:</strong> Phối hợp công tác Chi bộ và phụ trách công việc Văn phòng Khu phố.</p></div></article>
+   <article class="person-card reveal"><div class="person-photo">BỔ SUNG<br>ẢNH CHÂN DUNG</div><div><span class="person-role">CÔNG TÁC MẶT TRẬN</span><h3>Trưởng Ban Công tác Mặt trận</h3><p><strong>Họ và tên:</strong> [Cập nhật sau]</p><p><strong>Vai trò:</strong> Tập hợp, phát huy sức mạnh đại đoàn kết toàn dân và phối hợp các hoạt động tại khu dân cư.</p></div></article>
+  </div>
+  <div class="info-panels">
+   <article class="info-panel reveal"><div class="panel-no">01</div><h3>Các tổ dân phố</h3><p>Cập nhật danh sách hoặc sơ đồ các tổ dân phố thuộc Khu phố 25 để người xem dễ hình dung phạm vi sinh hoạt cộng đồng.</p></article>
+   <article class="info-panel reveal"><div class="panel-no">02</div><h3>Gắn kết người dân</h3><p>Giới thiệu các hoạt động họp dân, tuyên truyền, vận động và phối hợp giải quyết những vấn đề chung tại địa bàn.</p></article>
+   <article class="info-panel reveal"><div class="panel-no">03</div><h3>Xây dựng khu dân cư</h3><p>Ghi lại những hoạt động thiết thực về an sinh xã hội, vệ sinh môi trường, an ninh trật tự và nếp sống văn minh.</p></article>
+  </div>
+  <div class="community-note reveal">“Gần dân, hiểu dân, lắng nghe nhân dân” – cùng phát huy tinh thần đoàn kết và trách nhiệm trong xây dựng khu phố ngày càng phát triển.</div>
+ </div>
+</section>
+
+<!-- Chi doan Khu pho 25 -->
+<section class="section youth-unit" id="chi-doan">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">DẤU ẤN TUỔI TRẺ ĐỊA PHƯƠNG</div><h2>Chi đoàn Khu phố 25</h2><div class="ornament"><span></span></div><p>Tuổi trẻ tiên phong – Đoàn kết – Sáng tạo – Cống hiến. Phát huy tinh thần xung kích của đoàn viên trong học tập, rèn luyện và phục vụ cộng đồng.</p></div>
+  <h3 style="font:700 1.35rem var(--serif);color:var(--wine);text-align:center;margin:0 0 20px">Ban Chấp hành Chi đoàn</h3>
+  <div class="bch-grid">
+   <article class="bch-card reveal"><div class="bch-photo">BỔ SUNG ẢNH CHÂN DUNG</div><h3>[Họ và tên]</h3><p>Bí thư Chi đoàn</p></article>
+   <article class="bch-card reveal"><div class="bch-photo">BỔ SUNG ẢNH CHÂN DUNG</div><h3>[Họ và tên]</h3><p>Phó Bí thư Chi đoàn</p></article>
+   <article class="bch-card reveal"><div class="bch-photo">BỔ SUNG ẢNH CHÂN DUNG</div><h3>[Họ và tên]</h3><p>Ủy viên Ban Chấp hành</p></article>
+   <article class="bch-card reveal"><div class="bch-photo">BỔ SUNG ẢNH CHÂN DUNG</div><h3>[Họ và tên]</h3><p>Ủy viên Ban Chấp hành</p></article>
+   <article class="bch-card reveal"><div class="bch-photo">BỔ SUNG ẢNH CHÂN DUNG</div><h3>[Họ và tên]</h3><p>Ủy viên Ban Chấp hành</p></article>
+  </div>
+  <div class="activity-grid">
+   <article class="activity-card reveal"><div class="activity-no">01 / PHONG TRÀO</div><h3>Hoạt động Đoàn và phong trào thanh niên</h3><p>Cập nhật hình ảnh sinh hoạt Đoàn, hoạt động tình nguyện, sinh hoạt hè, chăm lo thiếu nhi, giáo dục truyền thống và các phong trào tại địa phương.</p><div class="activity-photo">BỔ SUNG HÌNH ẢNH HOẠT ĐỘNG</div></article>
+   <article class="activity-card reveal"><div class="activity-no">02 / CÔNG TRÌNH</div><h3>Công trình thanh niên</h3><p>Giới thiệu các công trình, phần việc do Chi đoàn đăng ký và thực hiện; nêu rõ mục tiêu, thời gian, kết quả và giá trị mang lại cho cộng đồng.</p><div class="activity-photo">BỔ SUNG HÌNH ẢNH CÔNG TRÌNH</div></article>
+   <article class="activity-card reveal"><div class="activity-no">03 / NÊU GƯƠNG</div><h3>Gương đoàn viên tiêu biểu</h3><p>Lan tỏa những câu chuyện đẹp về đoàn viên có tinh thần trách nhiệm, tích cực tham gia phong trào, có sáng kiến và đóng góp thiết thực.</p><div class="activity-photo">BỔ SUNG CHÂN DUNG / CÂU CHUYỆN</div></article>
+   <article class="activity-card reveal"><div class="activity-no">04 / HỌC TẬP THEO BÁC</div><h3>Tuổi trẻ làm theo lời Bác</h3><p>Giới thiệu những việc làm cụ thể của đoàn viên trong rèn luyện đạo đức, tác phong, tinh thần tự học, tình nguyện và trách nhiệm với nhân dân.</p><div class="activity-photo">BỔ SUNG HÌNH ẢNH THỰC TẾ</div></article>
+  </div>
+  <div class="highlight-strip reveal"><div><strong>Mỗi đoàn viên một việc làm tốt</strong><p>Biến nội dung học tập thành hành động thường xuyên, thiết thực, bắt đầu từ những việc gần gũi trong đời sống.</p></div><span>25</span></div>
+ </div>
+</section>
+
 <section class="section" id="tu-lieu"><div class="wrap"><div class="section-head"><div class="eyebrow">GÓC TƯ LIỆU</div><h2>Thư viện hình ảnh và không gian đọc</h2><div class="ornament"><span></span></div><p>Bổ sung hình ảnh tư liệu có chú thích, xuất xứ rõ ràng và hình ảnh hoạt động thực tế do Chi đoàn cung cấp.</p></div>
 <div class="gallery-grid">
 <div class="gallery-item"><span>Chân dung và cuộc đời Chủ tịch Hồ Chí Minh</span></div><div class="gallery-item"><span>Hành trình tìm đường cứu nước</span></div><div class="gallery-item"><span>Di sản tư tưởng và văn hóa</span></div><div class="gallery-item"><span>Bác Hồ với thanh niên</span></div><div class="gallery-item"><span>Hoạt động của Chi đoàn</span></div>
@@ -119,9 +197,9 @@
 </main>
 
 <footer class="footer"><div class="wrap"><div class="footer-grid">
-<div><h3>Không gian văn hóa Hồ Chí Minh</h3><p>Công trình thanh niên do Chi đoàn [Tên Chi đoàn] xây dựng, nhằm góp phần lan tỏa giá trị tư tưởng, đạo đức, phong cách Hồ Chí Minh trong đoàn viên, thanh thiếu nhi và cộng đồng.</p></div>
-<div><h3>Khám phá</h3><a href="#gioi-thieu">Giới thiệu không gian</a><a href="#tu-tuong">Giá trị cốt lõi</a><a href="#hanh-trinh">Dòng thời gian</a><a href="#tu-lieu">Thư viện tư liệu</a></div>
-<div><h3>Thông tin đơn vị</h3><p>Đơn vị thực hiện: Chi đoàn [Tên Chi đoàn]</p><p>Địa bàn: [Tên khu phố / phường]</p><p>Năm thực hiện: 2026</p></div>
+<div><h3>Không gian văn hóa Hồ Chí Minh</h3><p>Công trình thanh niên do Chi đoàn Khu phố 25 xây dựng, nhằm góp phần lan tỏa giá trị tư tưởng, đạo đức, phong cách Hồ Chí Minh trong đoàn viên, thanh thiếu nhi và cộng đồng.</p></div>
+<div><h3>Khám phá</h3><a href="#gioi-thieu">Giới thiệu không gian</a><a href="#tu-tuong">Giá trị cốt lõi</a><a href="#hanh-trinh">Dòng thời gian</a><a href="#ban-dieu-hanh">Ban điều hành Khu phố 25</a><a href="#chi-doan">Chi đoàn Khu phố 25</a><a href="#tu-lieu">Thư viện tư liệu</a></div>
+<div><h3>Thông tin đơn vị</h3><p>Đơn vị thực hiện: Chi đoàn Khu phố 25</p><p>Địa bàn: Khu phố 25, phường Thới An</p><p>Năm thực hiện: 2026</p></div>
 </div><div class="footer-bottom">NỘI DUNG PHỤC VỤ GIÁO DỤC, TUYÊN TRUYỀN VÀ TÌM HIỂU LỊCH SỬ • VUI LÒNG GHI RÕ NGUỒN TƯ LIỆU</div></div></footer>
 <button class="backtop" id="backtop" aria-label="Lên đầu trang">↑</button>
 
